@@ -1,0 +1,1 @@
+{"name": "প্রবাসী সহায়ক", "short_name": "প্রবাসী সহায়ক", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#fbf7ee", "theme_color": "#155e75", "lang": "bn", "icons": [{"src": "icon-512.png", "sizes": "1024x1024", "type": "image/png", "purpose": "any"}, {"src": "icon-512.png", "sizes": "1024x1024", "type": "image/png", "purpose": "maskable"}]}
